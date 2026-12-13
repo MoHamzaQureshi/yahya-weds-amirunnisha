@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yahya weds Amirunnisha</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Nastaliq+Urdu&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#04291f;--red:#0b5a43;--gold:#d8a68c;--lite:#fbe9df;--ivory:#fbf8f1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(circle at 50% 0,var(--red),var(--wine) 60%,#021912) fixed;color:var(--ivory);font:500 1.2rem/1.6 'Cormorant Garamond',Georgia,serif;text-align:center;overflow-x:hidden}
+body.locked{overflow:hidden}
+.pat{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' fill='none' stroke='%23f3ddd0' stroke-opacity='.16'%3E%3Cpath d='M30 0Q34 26 60 30Q34 34 30 60Q26 34 0 30Q26 26 30 0z'/%3E%3Ccircle cx='30' cy='30' r='9'/%3E%3C/svg%3E")}
+.gold,h1,h2{font-family:Cinzel,serif;background:linear-gradient(105deg,#c58f76 25%,#fff8f3 45%,#d8a68c 60%,#c58f76 80%) 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+h1{font-size:clamp(1.5rem,7.5vw,3rem);line-height:1.3}
+h2{font-size:1.4rem}
+.ar{font-family:Amiri,serif;direction:rtl;color:var(--lite);font-size:1.7rem;line-height:2}
+section{max-width:700px;margin:auto;padding:4rem 1.1rem}
+.card{position:relative;padding:3rem 1.2rem;border:3px double var(--gold);border-radius:50% 50% 10px 10px/170px 170px 10px 10px;background-color:#073f2f;box-shadow:0 0 0 8px var(--wine),0 0 0 9px var(--gold),0 20px 60px #000a}
+.ivory{background-color:var(--ivory);color:var(--red)}
+.ivory h2,.ivory .gold{background-image:linear-gradient(105deg,#0b5a43 30%,#1d8262 50%,#0b5a43 70%)}
+.weds{display:flex;align-items:center;gap:.8rem;margin:1.6rem 0}
+.weds:before,.weds:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.weds span{font:700 1.3rem Cinzel,serif;color:var(--wine);background:radial-gradient(circle at 35% 30%,#fff8f3,#d8a68c 60%,#9a6450);border-radius:50%;width:96px;height:96px;line-height:96px;animation:beat 2s ease-in-out infinite alternate}
+@keyframes beat{to{transform:scale(1.09);box-shadow:0 0 35px #ffd9c2}}
+.father{font-style:italic}
+.father b{display:block;font-style:normal;letter-spacing:.05em}
+.date{font-size:1.7rem;margin:.6rem}
+.btn{display:inline-block;margin-top:1.3rem;padding:.7rem 1.5rem;border-radius:40px;border:0;background:linear-gradient(110deg,#c99279,#fbe9df,#c99279);color:var(--wine);font:700 .9rem Cinzel,serif;text-decoration:none;cursor:pointer}
+/* palace doors */
+#gate{position:fixed;inset:0;z-index:20;perspective:1400px;transition:visibility 0s 2.6s}
+.door{position:absolute;top:0;bottom:0;width:50%;background-color:var(--red);border:6px double var(--gold);box-shadow:inset 0 0 60px #000c;transition:transform 2.2s .4s cubic-bezier(.6,0,.3,1)}
+.door:after{content:"";position:absolute;inset:8% 10%;border:2px solid var(--gold);border-radius:50% 50% 0 0/22% 22% 0 0}
+.dl{left:0;transform-origin:left}.dr{right:0;transform-origin:right}
+.greet{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:1rem;transition:opacity .6s}
+.greet>div{background:#042a1fee;border:1px solid var(--gold);border-radius:160px 160px 12px 12px;padding:3.5rem 1rem 1.5rem;max-width:360px}
+#gate.open{visibility:hidden}
+.open .dl{transform:rotateY(-105deg)}.open .dr{transform:rotateY(105deg)}.open .greet{opacity:0}
+/* motion */
+#fx{position:fixed;inset:0;z-index:15;pointer-events:none;overflow:hidden}
+#fx i{position:absolute;top:-30px;width:13px;height:16px;border-radius:80% 0;background:linear-gradient(135deg,#ffffff,#f0cfc0);animation:fall linear infinite}
+#fx i.dust{top:auto;bottom:-10px;width:4px;height:4px;border-radius:50%;background:var(--lite);box-shadow:0 0 9px 2px var(--gold);animation-name:rise}
+@keyframes fall{to{transform:translate(80px,108vh) rotate3d(1,1,1,720deg)}}
+@keyframes rise{50%{opacity:1}to{transform:translate(-40px,-105vh);opacity:0}}
+.lan{position:absolute;top:0;width:40px;transform-origin:top;animation:sway 4s ease-in-out infinite alternate;filter:drop-shadow(0 0 16px #ffd9c2)}
+.r{animation-delay:-2s}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.rosette{width:110px;height:110px;margin:0 auto 1rem;border-radius:50%;background:repeating-conic-gradient(var(--gold) 0 6deg,transparent 6deg 18deg);-webkit-mask:radial-gradient(transparent 30%,#000 32%);mask:radial-gradient(transparent 30%,#000 32%);animation:spin 20s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rev{opacity:0;transform:perspective(900px) rotateX(25deg) translateY(70px);transition:1.4s cubic-bezier(.2,.8,.2,1)}
+.rev.on{opacity:1;transform:none}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:10;display:flex;justify-content:center;gap:1.4rem;padding:.6rem .5rem calc(.6rem + env(safe-area-inset-bottom));background:#021a13f2;border-top:1px solid var(--gold);font-size:1rem}
+nav a,nav button{color:var(--lite);text-decoration:none;background:0;border:0;font:inherit;cursor:pointer}
+main{padding-bottom:3rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#fx{display:none}}
+.fig{position:relative;width:86px;margin:0 auto .4rem;opacity:0;transition:1.6s cubic-bezier(.2,.8,.2,1)}
+.fig svg{position:relative;width:100%;height:165px;animation:bob 2.6s ease-in-out infinite alternate;filter:drop-shadow(0 8px 10px #0007)}
+@keyframes bob{from{transform:translateY(0) rotate(-.5deg)}to{transform:translateY(-5px) rotate(.5deg)}}
+.fig svg{transition:translate 1.8s cubic-bezier(.2,.8,.2,1)}.fl svg{translate:-70vw 0}.fr svg{translate:70vw 0}.fig.on{opacity:1}.fig.on svg{translate:0 0}
+.couple{display:flex;justify-content:center;align-items:center;margin-top:1.5rem}
+.couple .fig{width:86px;margin:0}
+.couple b{font-size:2rem;color:#d9536f;z-index:1;animation:heart .8s ease-in-out infinite alternate}
+@keyframes heart{to{transform:scale(1.5)}}
+#fx i.love{top:auto;width:auto;height:auto;background:none;font-style:normal;color:#f4a9b8;font-size:22px;animation:love 2.6s ease-out forwards}
+@keyframes love{to{transform:translate(var(--x),-220px) rotate(40deg) scale(1.5);opacity:0}}
+.toran{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:0 4px}
+.toran i{width:10px;height:54px;transform-origin:top;background:radial-gradient(circle,#fff 3px,#f4a9b8 4px,transparent 5px) 0 0/10px 11px;animation:sway 3s ease-in-out infinite alternate}
+.toran i:nth-child(even){height:32px;animation-delay:-1.5s}
+.rings{display:flex;justify-content:center;margin-bottom:.8rem}
+.rings i{width:46px;height:46px;border:5px solid #c99279;border-radius:50%;box-shadow:0 0 14px #ffd9c2;animation:ring1 2s ease-in-out infinite alternate}
+.rings i+i{margin-left:-14px;animation-name:ring2}
+@keyframes ring1{from{transform:translateX(-12px)}to{transform:translateX(2px)}}
+@keyframes ring2{from{transform:translateX(12px)}to{transform:translateX(-2px)}}
+.dove{position:absolute;left:-50px;top:18%;font-size:26px;animation:dove 14s linear infinite}
+.dove+.dove{top:25%;font-size:19px;animation-delay:1.2s}
+@keyframes dove{0%{transform:translate(0,0) scaleX(-1)}25%{transform:translate(28vw,-40px) scaleX(-1)}50%{transform:translate(56vw,0) scaleX(-1)}75%,100%{transform:translate(115vw,-50px) scaleX(-1)}}
+.names{padding-left:.6rem;padding-right:.6rem}
+.person{display:flex;align-items:center;gap:.4rem}.person.flip{flex-direction:row-reverse}
+.person>div:last-child{flex:1;min-width:0}
+.person .fig{flex:none;width:76px;margin:0}
+.person .fig svg{height:150px}
+.person h1{font-size:clamp(1.05rem,5.4vw,2.3rem)}
+.person .father{font-size:1rem}
+.clan{display:block;width:100%;max-width:380px;height:auto;margin:1.2rem auto;}
+.kids{display:block;width:100%;max-width:340px;margin:1rem auto 0}
+.kid{animation:hop .7s ease-in-out infinite alternate}
+@keyframes hop{to{transform:translateY(-8px)}}
+</style>
+</head>
+<body class="locked">
+<div id="fx" aria-hidden="true"><b class="dove">🕊️</b><b class="dove">🕊️</b></div>
+<div id="gate">
+ <div class="door dl pat"></div><div class="door dr pat"></div>
+ <div class="greet"><div>
+  <p class="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p><i>In the name of Allah, the Most Gracious, the Most Merciful.</i></p>
+  <p class="ar" style="font-size:1.3rem">السلام عليكم ورحمة الله وبركاته</p>
+  <p style="font-size:1rem">Assalamu Alaikum Wa Rahmatullahi Wa Barakatuh</p>
+  <button class="btn" onclick="openInvite()">OPEN YOUR INVITATION</button>
+ </div></div>
+</div>
+<main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lantern" viewBox="0 0 40 130"><path d="M20 0v60" stroke="#d8a68c"/><path fill="#d8a68c" d="M20 56l13 18H7zM9 76h22l5 20-9 22H13L4 96zM14 120h12l-6 9z"/><path fill="#fff6ee" d="M20 82q10 12 0 28-10-16 0-28z"/></symbol><symbol id="groom" viewBox="0 0 100 200"><path fill="#f3e6d3" d="M39 150h9v42h-9zM52 150h9v42h-9z"/><path fill="#5a2a1c" d="M33 190h15v7H31zM52 190h15l2 7H52z"/><path fill="#fbf6ea" stroke="#c99279" stroke-width="1.5" d="M45 54h10l20 10 8 58-9 2-8-45 4 81H30l4-81-8 45-9-2 8-58z"/><path fill="#8d1d36" d="M32 63l8-4 9 97-10 2z"/><path stroke="#c99279" stroke-width="3" stroke-dasharray="1 10" stroke-linecap="round" d="M53 68v78"/><path fill="#e3ac86" d="M46 46h8v10h-8z"/><ellipse cx="50" cy="38" rx="11" ry="14" fill="#e3ac86"/><path fill="#2b1710" d="M39 39q1 17 11 17t11-17q-2 10-7 8-4-3-8 0-5 2-7-8z"/><path stroke="#3a1c14" stroke-width="1.2" stroke-linecap="round" fill="none" d="M43 37q3 2 5 0M52 37q3 2 5 0M50 38v6"/><path fill="#8d1d36" d="M37 31Q34 8 51 9t13 22q-13-8-27 0z"/><path stroke="#f7d9c8" stroke-width="1.8" fill="none" d="M39 22q11-9 24-2M41 15q10-5 19 2"/><path fill="#fff" d="M50 17q-4-10 5-15-3 7-2 15z"/></symbol>
+<symbol id="bride" viewBox="0 0 100 200"><path fill="#a3173a" d="M50 14C30 14 33 40 30 60L12 178q38 12 76 0L70 60C67 40 70 14 50 14z"/><path fill="#c92f55" d="M39 58q11 8 22 0l-4 36H43zM43 93h14l29 100q-36 11-72 0z"/><path stroke="#fbe0cf" stroke-width="3" fill="none" d="M17 187q33 9 66 0M43 95h14"/><path stroke="#fbe0cf" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 11" fill="none" d="M24 164q26 8 52 0M32 136q18 6 36 0"/><path fill="#eec0a0" d="M46 46h8v13l-4 4-4-4z"/><ellipse cx="50" cy="38" rx="10.5" ry="13.5" fill="#eec0a0"/><path fill="#2b1710" d="M38 40q-1-19 12-18 13-1 12 18-4-12-12-15-8 3-12 15z"/><path stroke="#3a1c14" stroke-width="1.2" stroke-linecap="round" fill="none" d="M43 37q3 2 5 0M52 37q3 2 5 0M50 38v6"/><path stroke="#a3173a" stroke-width="2" stroke-linecap="round" d="M47 47q3 2 6 0"/><path stroke="#ffe3d3" stroke-width="1.5" fill="none" d="M50 23v8M41 57q9 11 18 0M39 43v6M61 43v6M37 27q13-16 26 0"/><circle cx="50" cy="31" r="2" fill="#ffe3d3"/></symbol></svg>
+<section id="home" style="position:relative">
+ <div class="toran" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+ <svg class="lan" style="left:3%" viewBox="0 0 40 130"><use href="#lantern"/></svg><svg class="lan r" style="right:3%" viewBox="0 0 40 130"><use href="#lantern"/></svg>
+ <div class="rosette" style="margin-top:4rem"></div>
+ <p style="margin-bottom:2rem">With the blessings of Allah (SWT), you are cordially invited to celebrate the wedding of</p>
+ <div class="card pat rev names">
+  <div class="person"><div class="fig fl"><svg viewBox="0 0 100 200" role="img" aria-label="groom"><use href="#groom"/></svg></div><div><h1>YAHYA QURESHI</h1><p class="father">Son of<b>LATE MUSTUFA ANWAR HUSSAIN QURESHI</b></p></div></div>
+  <div class="weds"><span>WEDS</span></div>
+  <div class="person flip"><div class="fig fr"><svg viewBox="0 0 100 200" role="img" aria-label="bride"><use href="#bride"/></svg></div><div><h1>AMIRUNNISHA QURESHI</h1><p class="father">Daughter of<b>SAJID AHMED KAMALWALA QURESHI</b></p></div></div>
+ </div>
+</section>
+<section class="rev">
+ <blockquote><i>“And among His signs is that He created for you spouses from among yourselves, that you may find tranquillity in them; and He placed between you affection and mercy.”</i></blockquote>
+ <p class="gold">Quran, Surah Ar-Rum (30:21)</p>
+</section>
+<div id="events"></div>
+<section id="family" class="rev"><div class="card pat">
+ <div class="rings"><i></i><i></i></div>
+ <h1 style="margin-bottom:1.2rem">FAMILY</h1>
+ <p><i>Rooted in the blessings of our elders and held together by love, our family joyfully invites you to share in our happiness.</i></p>
+ <svg class="clan" viewBox="0 0 300 210" role="img" aria-label="Family silhouette under an arch"><path fill="none" stroke="#f3cdb9" stroke-width="1.5" d="M8 196V100Q8 45 80 32Q128 25 150 4Q172 25 220 32Q292 45 292 100V196"/><g fill="#f3cdb9" stroke="#073f2f" stroke-width="2.5"><g transform="translate(55 58) scale(0.88)"><path d="M0 7C-20 7-18 30-21 46-25 62-27 75-31 90l8 3L-36 147q36 8 72 0L23 93l8-3C27 75 25 62 21 46 18 30 20 7 0 7z"/></g><g transform="translate(100 38) scale(1.0133333333333334)"><ellipse cx="0" cy="24" rx="12" ry="14"/><path d="M-12 19q0-17 12-17t12 17z"/><path d="M-7 36Q-24 40-27 54L-33 102q3 5 8 1l7-35L-23 122h12l3 28h6l2-24 2 24h6l3-28h12L18 68l7 35q5 4 8-1L27 54Q24 40 7 36z"/></g><g transform="translate(152 28) scale(1.08)"><ellipse cx="0" cy="24" rx="12" ry="14"/><path d="M-12 19q0-17 12-17t12 17z"/><path d="M-7 36Q-24 40-27 54L-33 102q3 5 8 1l7-35L-23 122h12l3 28h6l2-24 2 24h6l3-28h12L18 68l7 35q5 4 8-1L27 54Q24 40 7 36z"/></g><g transform="translate(205 48) scale(0.9466666666666667)"><path d="M0 7C-20 7-18 30-21 46-25 62-27 75-31 90l8 3L-36 147q36 8 72 0L23 93l8-3C27 75 25 62 21 46 18 30 20 7 0 7z"/></g><g transform="translate(245 96) scale(0.6266666666666667)"><ellipse cx="0" cy="24" rx="12" ry="14"/><path d="M-12 19q0-17 12-17t12 17z"/><path d="M-7 36Q-24 40-27 54L-33 102q3 5 8 1l7-35L-23 122h12l3 28h6l2-24 2 24h6l3-28h12L18 68l7 35q5 4 8-1L27 54Q24 40 7 36z"/></g><g transform="translate(272 108) scale(0.5466666666666666)"><path d="M0 7C-20 7-18 30-21 46-25 62-27 75-31 90l8 3L-36 147q36 8 72 0L23 93l8-3C27 75 25 62 21 46 18 30 20 7 0 7z"/></g></g><path stroke="#f3cdb9" stroke-width="3" stroke-linecap="round" d="M20 196h260"/></svg>
+ <p>Late Yusuf Qureshi (Lelu)</p><p>Late Mustufa Anwar Hussain Qureshi</p>
+ <p>Ata Mohammad Qureshi</p><p>Muneer Ahmed Qureshi</p><p>Abdul Ahad Qureshi</p><p>Hamza Qureshi</p><p>Raza Qureshi</p><p>Aman Qureshi</p>
+</div></section>
+<section class="rev"><div class="card ivory pat">
+ <p class="gold" style="font-size:1.3rem">A sweet invitation</p>
+ <svg class="kids" viewBox="0 0 280 145" role="img" aria-label="Aayesha, Isma and Haider"><g transform="translate(0 0)"><g class="kid" style="animation-delay:-0s"><circle cx="18" cy="48" r="11" fill="#3a1c14"/><circle cx="72" cy="48" r="11" fill="#3a1c14"/><path stroke="#f1c6a4" stroke-width="7" stroke-linecap="round" d="M32 80L12 62M58 80l18 14"/><path stroke="#5a2a1c" stroke-width="9" stroke-linecap="round" d="M37 118v14M53 118v14"/><path fill="#d63a60" d="M32 70h26l16 52q-29 10-58 0z"/><circle cx="45" cy="44" r="27" fill="#f1c6a4"/><path fill="#3a1c14" d="M18 42q1-27 27-27t27 27q-17-2-27-17-9 15-27 17z"/><circle cx="66" cy="24" r="7" fill="#fff"/><circle cx="66" cy="24" r="3" fill="#e0607e"/><circle cx="35" cy="47" r="3.5" fill="#3a1c14"/><circle cx="55" cy="47" r="3.5" fill="#3a1c14"/><path stroke="#a3384a" stroke-width="2.5" stroke-linecap="round" fill="none" d="M37 57q8 8 16 0"/><path stroke="#ef8f8f" stroke-width="6" stroke-linecap="round" d="M26 56h4M60 56h4"/><circle cx="11" cy="58" r="7" fill="#e0607e"/><circle cx="11" cy="58" r="2.5" fill="#ffe9a8"/></g></g><g transform="translate(95 0)"><g class="kid" style="animation-delay:-0.5s"><circle cx="18" cy="48" r="11" fill="#3a1c14"/><circle cx="72" cy="48" r="11" fill="#3a1c14"/><path stroke="#f1c6a4" stroke-width="7" stroke-linecap="round" d="M32 80L12 62M58 80l18 14"/><path stroke="#5a2a1c" stroke-width="9" stroke-linecap="round" d="M37 118v14M53 118v14"/><path fill="#1d8262" d="M32 70h26l16 52q-29 10-58 0z"/><circle cx="45" cy="44" r="27" fill="#f1c6a4"/><path fill="#3a1c14" d="M18 42q1-27 27-27t27 27q-17-2-27-17-9 15-27 17z"/><circle cx="66" cy="24" r="7" fill="#fff"/><circle cx="66" cy="24" r="3" fill="#e0607e"/><circle cx="35" cy="47" r="3.5" fill="#3a1c14"/><circle cx="55" cy="47" r="3.5" fill="#3a1c14"/><path stroke="#a3384a" stroke-width="2.5" stroke-linecap="round" fill="none" d="M37 57q8 8 16 0"/><path stroke="#ef8f8f" stroke-width="6" stroke-linecap="round" d="M26 56h4M60 56h4"/><circle cx="11" cy="58" r="7" fill="#e0607e"/><circle cx="11" cy="58" r="2.5" fill="#ffe9a8"/></g></g><g transform="translate(188 0)"><g class="kid" style="animation-delay:-1s"><path stroke="#f1c6a4" stroke-width="7" stroke-linecap="round" d="M32 80L12 62M58 80l18 14"/><path stroke="#5a2a1c" stroke-width="9" stroke-linecap="round" d="M37 118v14M53 118v14"/><path fill="#c99279" d="M29 70h32l6 50H23z"/><circle cx="45" cy="44" r="27" fill="#f1c6a4"/><path fill="#3a1c14" d="M18 40q2-24 27-24t27 24q-14-12-27-11t-27 11z"/><path fill="#1d8262" d="M22 25q4-18 23-18t23 18q-23-9-46 0z"/><circle cx="35" cy="47" r="3.5" fill="#3a1c14"/><circle cx="55" cy="47" r="3.5" fill="#3a1c14"/><path stroke="#a3384a" stroke-width="2.5" stroke-linecap="round" fill="none" d="M37 57q8 8 16 0"/><path stroke="#ef8f8f" stroke-width="6" stroke-linecap="round" d="M26 56h4M60 56h4"/><circle cx="11" cy="58" r="7" fill="#e0607e"/><circle cx="11" cy="58" r="2.5" fill="#ffe9a8"/></g></g></svg>
+ <p style="margin:1rem 0"><i>Our hearts are dancing with joy! Please come and celebrate with us, shower the bride and groom with your duas, and make these happy days even sweeter. We will be waiting for you with big smiles.</i></p>
+ <p>With love,</p><h2>AAYESHA, ISMA<br>&amp; HAIDER</h2>
+</div></section>
+</main>
+<nav><a href="#home">Home</a><a href="#nikah">Nikah</a><a href="#walima">Walima</a><a href="#family">Family</a></nav>
+<script>
+/* ===== EDIT VENUE ADDRESSES HERE ===== */
+const EVENTS=[
+ {id:"nikah",style:"",title:"THE NIKAH CEREMONY",urdu:"نکاح مبارک",date:"Saturday<br>2 January 2027",venue:"MADNI MASKAN",address:"",
+  text:"With the blessings of Allah (SWT), we request the honour of your presence and duas as we celebrate the sacred bond of Nikah."},
+ {id:"walima",style:"ivory",title:"THE WALIMA CELEBRATION",urdu:"ولیمہ مبارک",date:"Monday<br>4 January 2027",venue:"QURESH HALL",address:"",
+  text:"Your presence and blessings will make our celebration even more special. We warmly invite you to join us for the Walima celebration."}
+];
+const $=id=>document.getElementById(id);
+$("events").innerHTML=EVENTS.map(e=>`
+<section id="${e.id}" class="rev"><div class="card pat ${e.style}">
+ <div class="rings"><i></i><i></i></div>
+ <p class="gold" style="font-family:'Noto Nastaliq Urdu',serif;font-size:1.8rem;line-height:2.6">${e.urdu}</p>
+ <h2>${e.title}</h2><p class="date">${e.date}</p>
+ <h1>${e.venue}</h1><p>${e.address}</p><p>${e.text}</p>
+ <div class="couple"><div class="fig fl"><svg viewBox="0 0 100 200" role="img" aria-label="groom"><use href="#groom"/></svg></div><b>♥</b><div class="fig fr"><svg viewBox="0 0 100 200" role="img" aria-label="bride"><use href="#bride"/></svg></div></div>
+</div></section>`).join("");
+
+for(let i=0;i<40;i++){
+ const p=document.createElement("i");
+ if(i>15)p.className="dust";
+ p.style.cssText=`left:${Math.random()*100}%;animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*18}s`;
+ $("fx").appendChild(p);
+}
+function hearts(el){const r=el.getBoundingClientRect();for(let i=0;i<14;i++){const p=document.createElement("i");p.className="love";p.textContent=i%2?"♥":"✿";p.style.cssText=`left:${r.left+Math.random()*r.width}px;top:${r.top+Math.random()*r.height}px;--x:${Math.random()*140-70}px;animation-delay:${Math.random()}s`;$("fx").appendChild(p);setTimeout(()=>p.remove(),3800)}}
+const io=new IntersectionObserver(l=>l.forEach(x=>{
+ if(!x.isIntersecting||x.target.classList.contains("on"))return;
+ x.target.classList.add("on");
+ if(x.target.classList.contains("fig"))setTimeout(()=>hearts(x.target),900);
+}),{threshold:.08});
+function openInvite(){
+ $("gate").classList.add("open");
+ setTimeout(()=>{document.body.classList.remove("locked");document.querySelectorAll(".rev,.fig").forEach(el=>io.observe(el))},1500);
+}
+</script>
+</body>
+</html>
